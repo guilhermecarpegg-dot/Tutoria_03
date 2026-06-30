@@ -45,6 +45,10 @@ programa {
     caso 4:
       escreva("Programa encerrado.")
       pare
+
+    caso contrario:
+      escreva("Opcao invalida!")
+      pare
       }
     }
   }
