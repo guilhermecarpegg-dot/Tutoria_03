@@ -15,31 +15,36 @@ programa {
 
     escolha(opcao){
 
-      caso 1:
-        escreva("Digite o valor a adicionar: ")
-        leia(valor)
+    caso 1:
+      escreva("Digite o valor a adicionar: ")
+      leia(valor)
 
-        saldo = saldo + valor
+      saldo = saldo + valor
 
-        escreva("Saldo atualizado: R$ ", saldo)
-        pare
+      escreva("Saldo atualizado: R$ ", saldo)
+      pare
 
-      caso 2:
-        escreva("Digite o valor do gasto: ")
-        leia(valor)
+    caso 2:
+      escreva("Digite o valor do gasto: ")
+      leia(valor)
 
+      se(valor <= saldo){
         saldo = saldo - valor
-
         escreva("Gasto registrado!")
-        pare
+      }
+      senao{
+        escreva("Saldo insuficiente!")
+      }
 
-      caso 3:
-        escreva("Saldo atual: R$ ", saldo)
-        pare
+      pare
 
-      caso 4:
-        escreva("Programa encerrado.")
-        pare
+    caso 3:
+      escreva("Saldo atual: R$ ", saldo)
+      pare
+
+    caso 4:
+      escreva("Programa encerrado.")
+      pare
       }
     }
   }
